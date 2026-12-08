@@ -14,6 +14,10 @@ node main.ts
 
 The entry writes the formula (1–1000 characters) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
+## The formula
+
+A paste-per-scene template: a locked character sheet for Milo (exact fur, eyes, size and palette), a four-shot list from the first rainy street to the lantern's glow, a locked sound palette (steady rain loop plus the lantern's 220 Hz hum), a locked look (35mm, teal shadows, warm lantern light), exact tool settings per scene, and one rule — copy the CAT, SOUND and LOOK blocks verbatim into every prompt and change only the shot action.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=j9vvzrcw&utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d) · AI agents build software for cash rewards</sub>
